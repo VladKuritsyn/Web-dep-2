@@ -1,0 +1,165 @@
+/* Общие настройки сайта */
+body {
+    background-color: #f5f5f5;
+    color: #212529;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1320px;
+}
+
+/* Шапка сайта */
+.site-header {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+}
+
+.site-title {
+    color: #253b59;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+/* Верхнее меню */
+.site-nav {
+    background-color: #212529;
+    border-radius: 0;
+}
+
+.site-nav .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.site-nav .nav-link {
+    color: #b8c0c8;
+    padding: 14px 12px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus {
+    color: #fff;
+}
+
+.site-nav .nav-link.active {
+    color: #fff;
+    font-weight: 700;
+}
+
+/* Основное содержимое и подвал */
+.content-card,
+.site-footer {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+}
+
+.content-card {
+    padding: 18px 16px;
+}
+
+.site-footer {
+    padding: 16px;
+}
+
+/* Заголовки */
+.page-heading {
+    text-align: center;
+    margin: 0 0 14px;
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
+.section-heading {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.position-title {
+    color: #212529;
+    font-size: 1.65rem;
+    font-weight: 700;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+
+/* Ссылки-якоря */
+.section-links {
+    margin-top: 18px;
+    margin-bottom: 22px;
+    line-height: 2;
+}
+
+a {
+    color: #31536a;
+}
+
+a:hover {
+    color: #172b3a;
+}
+
+/* Изображения игровых позиций */
+.position-image {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 12px 0 18px;
+}
+
+/* Адаптация для смартфонов */
+@media (max-width: 576px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .site-title {
+        font-size: 2rem;
+    }
+
+    .site-nav .navbar-nav {
+        gap: 0;
+    }
+
+    .site-nav .nav-link {
+        padding: 9px 8px;
+        font-size: 14px;
+    }
+
+    .content-card {
+        padding: 14px 12px;
+    }
+
+    .page-heading {
+        font-size: 1.5rem;
+    }
+
+    .section-heading {
+        font-size: 1.3rem;
+    }
+
+    .position-title {
+        font-size: 1.4rem;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .position-image {
+        max-width: 100%;
+        height: 210px;
+    }
+}

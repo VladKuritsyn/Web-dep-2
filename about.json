@@ -1,0 +1,34 @@
+
+[
+    {
+        "name": "Курицын Владислав Андреевич",
+        "role": "Автор сайта",
+        "email": "vlankuritsyn@edu.hse.ru",
+        "image": "author.jpg",
+        "description": "Студент образовательной программы «Фундаментальная и прикладная математика» НИУ ВШЭ.",
+        "link": "https://nnov.hse.ru/ba/math/",
+        "linkText": "Страница образовательной программы",
+        "link_control1": "https://vladkuritsyn.github.io/WebDep-N1/",
+        "text_control1":"Контрольная работа 1",
+        "link_control2": "https://vladkuritsyn.github.io/WebDep-N1/",
+        "text_control2":"Контрольная работа 2"
+    },
+    {
+        "name": "Ноздринова Елена Вячеславовна",
+        "role": "Академический руководитель",
+        "email": "enozdrinova@hse.ru",
+        "image": "supervisor.jpg",
+        "description": "Академический руководитель образовательной программы.",
+        "link": "https://www.hse.ru/org/persons/206140633/",
+        "linkText": "Страница на сайте ВШЭ"
+    },
+    {
+        "name": "Емельянова Мария Максимовна",
+        "role": "Менеджер образовательной программы",
+        "email": "memelyanova@hse.ru",
+        "image": "manager.jpg",
+        "description": "Менеджер образовательной программы.",
+        "link": "https://www.hse.ru/org/persons/420359299",
+        "linkText": "Страница на сайте ВШЭ"
+    }
+]
